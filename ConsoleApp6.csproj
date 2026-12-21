@@ -31,7 +31,7 @@
     <PackageReference Include="Microsoft.SemanticKernel.Agents.OpenAI" Version="1.14.1-alpha" />
     <PackageReference Include="Microsoft.SemanticKernel.Connectors.OpenAI" Version="1.15.1" />
     <PackageReference Include="Microsoft.SemanticKernel.Experimental.Agents" Version="1.15.1-alpha" />
-    <PackageReference Include="YamlDotNet" Version="15.3.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
